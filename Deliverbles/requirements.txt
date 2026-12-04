@@ -1,0 +1,44 @@
+# Augle AI/ML Engineering Assignment — Exact Direct Dependencies
+# Verified runtime: Python 3.12.4 (Windows Anaconda environment)
+# Clean-install verification in a fresh virtualenv was NOT executed; versions below
+# match the exact installed packages tested across the codebase and pytest suite.
+#
+# Note on PyTorch wheels:
+# Installed CPU builds in the verified environment are torch==2.8.0+cpu and
+# torchvision==0.23.0+cpu. Standard PyPI pins (2.8.0 / 0.23.0) are specified below;
+# to force CPU-only wheels on Windows/Linux, install with:
+#   pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements.txt
+
+# Core Deep Learning & Tensor Ops
+torch==2.8.0
+torchvision==0.23.0
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.4.2
+
+# Computer Vision & Image Processing
+opencv-python==4.12.0.88
+Pillow==12.1.1
+
+# Configuration, Plotting & HTTP / Browser Collection
+PyYAML==6.0.1
+matplotlib==3.8.4
+requests==2.32.5
+playwright==1.65.3
+
+# Zero-Shot Proposal Generation & Training Logging
+transformers==5.25.0
+tensorboard==2.21.0
+
+# Agentic RAG Auditor & Gemini Embeddings / LLM
+google-genai==2.29.0
+
+# Optional Streamlit UI Dashboard (app.py)
+streamlit==1.32.0
+
+# Unit & Integration Testing
+pytest==9.1.1
+
+# Note on unused / omitted packages:
+# - wandb / gradio / ImageHash / tqdm: not imported by any project module
+#   (train.py uses TensorBoard SummaryWriter for experiment tracking).
